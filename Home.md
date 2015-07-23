@@ -1,4 +1,4 @@
-# Welcome to the Bit9 + Carbon Black Community!
+# Bit9 + Carbon Black Developer Network
 
 This community exists to support customers' use of the APIs provided by the Bit9 + Carbon Black product lines.
 This wiki will provide an overview of the APIs available to use, pointers to documentation, code, and examples
