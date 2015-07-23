@@ -16,4 +16,4 @@ The read API is actually comprised of two complementary APIs: a web-based REST A
 * Official Carbon Black Python API bindings - [REST API](https://github.com/carbonblack/cbapi/tree/master/client_apis/python)
 * Official Carbon Black C# API bindings - [REST API](https://github.com/carbonblack/cbapi/tree/master/client_apis/csharp)
 * Elixir language bindings - [REST API](https://github.com/redvers/cbclientapi), [Streaming API](https://github.com/redvers/cbserverapi) (Author: [Redvers Davies](https://github.com/redvers))
-* [ORM-style "cbapi2" Python API bindings](https://github.com/jgarman/cbapi2) (Author: [Jason Garman](https://github.com/jgarman))
+* Python ORM-style language bindings - [REST API](https://github.com/jgarman/cbapi2) (Author: [Jason Garman](https://github.com/jgarman))
