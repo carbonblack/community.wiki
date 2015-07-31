@@ -21,3 +21,4 @@ To get started, you need to acquire a REST API token from the Carbon Black user 
 * Official Carbon Black C# API bindings - [REST API](https://github.com/carbonblack/cbapi/tree/master/client_apis/csharp)
 * Elixir language bindings - [REST API](https://github.com/redvers/cbclientapi), [Streaming API](https://github.com/redvers/cbserverapi) (Author: [Redvers Davies](https://github.com/redvers))
 * Python ORM-style language bindings - [REST API](https://github.com/jgarman/cbapi2) (Author: [Jason Garman](https://github.com/jgarman))
+* Go language bindings - [Streaming API](https://github.com/sedarasecurity/gocbapi)
