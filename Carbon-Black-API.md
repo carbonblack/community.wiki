@@ -22,3 +22,4 @@ To get started, you need to acquire a REST API token from the Carbon Black user 
 * Elixir language bindings - [REST API](https://github.com/redvers/cbclientapi), [Streaming API](https://github.com/redvers/cbserverapi) (Author: [Redvers Davies](https://github.com/redvers))
 * Python ORM-style language bindings - [REST API](https://github.com/jgarman/cbapi2) (Author: [Jason Garman](https://github.com/jgarman))
 * Go language bindings - [Streaming API](https://github.com/sedarasecurity/gocbapi)
+* PHP language bindings - [REST API](https://github.com/javabudd/CbApi) (Author: [Andy O'Brien](https://github.com/javabudd))
