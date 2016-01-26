@@ -9,5 +9,5 @@ Listed below are some examples of customers & partners releasing open source add
 
 * [Remove duplicate computers](https://github.com/carbonblack/community/tree/master/bit9/code/Duplicate-Remove)
 * [FileBan-Tagging](https://github.com/carbonblack/community/tree/master/bit9/code/FileBan-Tagging)
-* [Gladius](https://github.com/carbonblack/community/tree/master/bit9/code/gladius) - Gladius is a terminal app to that makes digesting Bit9 alerts simple and easy to access. You can go through 'Malicious File', 'Potential Risk' file and FireEye 'Malicious File' events from the terminal. It will prompt you when the 'effectiveState' of a hash is not Banned and prompt you to do so after giving you a link to VT. If the hash in question has a certificate, it gives you the option to ban that as well.
+* [Gladius](https://github.com/droptables/Gladius) - Gladius is a terminal app to that makes digesting Bit9 alerts simple and easy to access. You can go through 'Malicious File', 'Potential Risk' file and FireEye 'Malicious File' events from the terminal. It will prompt you when the 'effectiveState' of a hash is not Banned and prompt you to do so after giving you a link to VT. If the hash in question has a certificate, it gives you the option to ban that as well.
 
